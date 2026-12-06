@@ -1,0 +1,23 @@
+# Build output
+target/
+out/
+*.class
+*.jar
+!.mvn/wrapper/*.jar
+
+# Native build products of the paper artifact
+paper/native/*.so
+paper/out/
+
+# NASM intermediates
+asm/*.bin
+asm/*.o
+
+# IDEs and OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store

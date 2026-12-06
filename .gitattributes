@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.asm linguist-language=Assembly
+paper/results/*.csv linguist-generated=true
+src/main/resources/**/kernels.properties linguist-generated=true
