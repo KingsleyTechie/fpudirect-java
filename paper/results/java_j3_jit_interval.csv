@@ -1,0 +1,7 @@
+mode|operations|checked|enclosed|degenerate_intervals|first_failure_index|runtime_ms
+interpreter only (-Xint)|Java operators|8000|8000|288|-1|6848.6
+C1 compiler only|Java operators|8000|1732|198930|1950|475.1
+default tiered C1 and C2|Java operators|8000|529|342698|2200|491.9
+interpreter only (-Xint)|machine code operations|8000|8000|288|-1|10517.8
+C1 compiler only|machine code operations|8000|8000|288|-1|567.9
+default tiered C1 and C2|machine code operations|8000|8000|288|-1|610.4

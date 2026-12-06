@@ -1,0 +1,19 @@
+dataset|method|kind|value|ulp_error|ns_per_element
+Infusion increments, 0.1 mL|Java for loop (C2 JIT)|JIT compiled, SSE2 double|999999.9998389754|1383191.477|1.1979
+Infusion increments, 0.1 mL|DoubleStream.sum()|library, compensated|1000000.0|0.477|3.3811
+Infusion increments, 0.1 mL|Kahan loop in Java|JIT compiled, compensated|1000000.0|0.477|3.0353
+Infusion increments, 0.1 mL|Vector API reduction|SIMD lanes, double|1000000.0000223045|191593.523|0.3081
+Infusion increments, 0.1 mL|JNI C double|native, SSE2 double|999999.9998389754|1383191.477|0.8853
+Infusion increments, 0.1 mL|JNI C long double|native, x87 80 bit|1000000.0000000871|747.523|1.3477
+Infusion increments, 0.1 mL|FFM direct SSE2 code|machine code, 53 bit|999999.9998389754|1383191.477|1.2785
+Infusion increments, 0.1 mL|FFM direct x87 code|machine code, 64 bit|1000000.0000000871|747.523|1.3753
+Infusion increments, 0.1 mL|BigDecimal exact|software, exact|1000000.0|0.000|301.9674
+Drug doses, lognormal mg|Java for loop (C2 JIT)|JIT compiled, SSE2 double|3.310292590414374E8|1250.551|1.2248
+Drug doses, lognormal mg|DoubleStream.sum()|library, compensated|3.3102925904151195E8|0.449|3.3601
+Drug doses, lognormal mg|Kahan loop in Java|JIT compiled, compensated|3.3102925904151195E8|0.449|2.9807
+Drug doses, lognormal mg|Vector API reduction|SIMD lanes, double|3.3102925904150385E8|135.551|0.2959
+Drug doses, lognormal mg|JNI C double|native, SSE2 double|3.310292590414374E8|1250.551|0.7829
+Drug doses, lognormal mg|JNI C long double|native, x87 80 bit|3.310292590415119E8|0.551|1.1538
+Drug doses, lognormal mg|FFM direct SSE2 code|machine code, 53 bit|3.310292590414374E8|1250.551|1.0563
+Drug doses, lognormal mg|FFM direct x87 code|machine code, 64 bit|3.310292590415119E8|0.551|1.1748
+Drug doses, lognormal mg|BigDecimal exact|software, exact|3.3102925904151195E8|0.000|292.4326

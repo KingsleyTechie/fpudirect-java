@@ -1,0 +1,9 @@
+policy|faulty_batches|flagged_batches|missed_batches|false_alarm_batches|ms
+no checks|636|0|636|0|14.4
+explicit check of every result|636|458|178|0|23.4
+hardware flags once per batch|636|344|292|0|23.5
+type weight recorded as 0|0.0 0.0 0.6224593312018546|none|||
+type height recorded as 0|Infinity 87.5 0.6224593312018546|divide by zero|||
+type negative creatinine|24.221453287197235 -87.5 NaN|invalid|||
+type logit of 1000|24.221453287197235 87.5 1.0|underflow|||
+type missing weight stored as NaN|NaN NaN 0.6224593312018546|none|||
