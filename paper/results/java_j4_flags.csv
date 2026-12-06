@@ -1,0 +1,15 @@
+case|path|result|hardware_flags
+BMI with weight recorded as 0 kg, divided the wrong way: height / weight|Java double|Infinity|divide by zero
+BMI with weight recorded as 0 kg, divided the wrong way: height / weight|direct machine code|Infinity|divide by zero
+0 / 0 (missing value coded as zero)|Java double|NaN|invalid
+0 / 0 (missing value coded as zero)|direct machine code|NaN|invalid
+Overflow: product of two large intermediate values|Java double|Infinity|overflow
+Overflow: product of two large intermediate values|direct machine code|Infinity|overflow
+Underflow: product of two tiny likelihoods|Java double|0.0|underflow
+Underflow: product of two tiny likelihoods|direct machine code|0.0|underflow
+Underflow, constants folded by javac: 1e-200 * 1e-200|Java double|0.0|none
+Underflow, constants folded by javac: 1e-200 * 1e-200|direct machine code|n/a|none
+Square root of a negative corrected value|Java double|NaN|invalid
+Square root of a negative corrected value|direct machine code|NaN|invalid (x87)
+exp(1000) in a logistic risk model|Java double|Infinity|overflow
+exp(1000) in a logistic risk model|direct machine code|n/a|none

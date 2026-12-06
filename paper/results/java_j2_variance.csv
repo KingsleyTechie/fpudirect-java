@@ -1,0 +1,96 @@
+log10_kappa|method|rel_error
+0.0005|double, one pass|4.905458e-14
+0.0005|double, one pass with Math.fma|4.883083e-14
+0.0005|x87 80 bit, one pass (FFM direct)|5.911308e-17
+0.0005|Welford, double|1.395279e-15
+0.0005|two pass, double|9.792350e-15
+1.0024|double, one pass|2.075910e-13
+1.0024|double, one pass with Math.fma|2.096048e-13
+1.0024|x87 80 bit, one pass (FFM direct)|1.723483e-16
+1.0024|Welford, double|1.953301e-15
+1.0024|two pass, double|1.024121e-14
+2.0030|double, one pass|1.012421e-12
+2.0030|double, one pass with Math.fma|9.921716e-13
+2.0030|x87 80 bit, one pass (FFM direct)|6.120342e-16
+2.0030|Welford, double|2.849560e-15
+2.0030|two pass, double|1.079935e-14
+3.0032|double, one pass|9.799074e-12
+3.0032|double, one pass with Math.fma|9.795382e-12
+3.0032|x87 80 bit, one pass (FFM direct)|1.392623e-14
+3.0032|Welford, double|3.521733e-15
+3.0032|two pass, double|9.451176e-15
+4.0033|double, one pass|3.652734e-11
+4.0033|double, one pass with Math.fma|3.654267e-11
+4.0033|x87 80 bit, one pass (FFM direct)|6.224335e-14
+4.0033|Welford, double|4.962687e-15
+4.0033|two pass, double|1.125938e-14
+5.0033|double, one pass|2.107121e-10
+5.0033|double, one pass with Math.fma|2.144677e-10
+5.0033|x87 80 bit, one pass (FFM direct)|9.563148e-13
+5.0033|Welford, double|5.631489e-16
+5.0033|two pass, double|6.045087e-15
+6.0033|double, one pass|1.295383e-08
+6.0033|double, one pass with Math.fma|1.290479e-08
+6.0033|x87 80 bit, one pass (FFM direct)|1.663147e-11
+6.0033|Welford, double|2.836886e-14
+6.0033|two pass, double|1.182920e-15
+7.0033|double, one pass|1.608740e-07
+7.0033|double, one pass with Math.fma|1.581118e-07
+7.0033|x87 80 bit, one pass (FFM direct)|5.597072e-11
+7.0033|Welford, double|1.238665e-13
+7.0033|two pass, double|6.581266e-15
+8.0033|double, one pass|6.829781e-07
+8.0033|double, one pass with Math.fma|6.739334e-07
+8.0033|x87 80 bit, one pass (FFM direct)|8.656315e-10
+8.0033|Welford, double|1.226576e-13
+8.0033|two pass, double|1.293651e-14
+9.0033|double, one pass|1.121268e-05
+9.0033|double, one pass with Math.fma|1.115428e-05
+9.0033|x87 80 bit, one pass (FFM direct)|1.787426e-08
+9.0033|Welford, double|1.083642e-12
+9.0033|two pass, double|1.095567e-14
+10.0033|double, one pass|6.726611e-05
+10.0033|double, one pass with Math.fma|6.803405e-05
+10.0033|x87 80 bit, one pass (FFM direct)|5.570003e-08
+10.0033|Welford, double|1.377400e-12
+10.0033|two pass, double|1.512462e-14
+11.0033|double, one pass|1.877599e-03
+11.0033|double, one pass with Math.fma|1.868194e-03
+11.0033|x87 80 bit, one pass (FFM direct)|5.316442e-08
+11.0033|Welford, double|1.160723e-11
+11.0033|two pass, double|6.887480e-15
+12.0033|double, one pass|4.002266e-02
+12.0033|double, one pass with Math.fma|3.977542e-02
+12.0033|x87 80 bit, one pass (FFM direct)|1.129140e-05
+12.0033|Welford, double|5.578996e-12
+12.0033|two pass, double|1.325230e-14
+13.0033|double, one pass|3.659604e-01
+13.0033|double, one pass with Math.fma|3.655857e-01
+13.0033|x87 80 bit, one pass (FFM direct)|1.109712e-04
+13.0033|Welford, double|3.657804e-11
+13.0033|two pass, double|1.344556e-14
+14.0033|double, one pass|2.281401e+00
+14.0033|double, one pass with Math.fma|2.289470e+00
+14.0033|x87 80 bit, one pass (FFM direct)|1.544284e-04
+14.0033|Welford, double|1.917263e-11
+14.0033|two pass, double|1.481760e-14
+15.0033|double, one pass|6.283261e+00
+15.0033|double, one pass with Math.fma|6.226581e+00
+15.0033|x87 80 bit, one pass (FFM direct)|3.590693e-03
+15.0033|Welford, double|2.958306e-10
+15.0033|two pass, double|2.022478e-14
+16.0033|double, one pass|6.043669e+01
+16.0033|double, one pass with Math.fma|6.119717e+01
+16.0033|x87 80 bit, one pass (FFM direct)|1.054089e-01
+16.0033|Welford, double|2.278360e-09
+16.0033|two pass, double|3.446888e-13
+17.0033|double, one pass|2.281369e+03
+17.0033|double, one pass with Math.fma|2.267941e+03
+17.0033|x87 80 bit, one pass (FFM direct)|1.713863e+00
+17.0033|Welford, double|6.920947e-10
+17.0033|two pass, double|7.890417e-12
+18.0033|double, one pass|1.724356e+04
+18.0033|double, one pass with Math.fma|1.743386e+04
+18.0033|x87 80 bit, one pass (FFM direct)|7.438975e+00
+18.0033|Welford, double|2.307687e-08
+18.0033|two pass, double|5.316073e-11

@@ -1,0 +1,5 @@
+path|ns_per_call
+Math.abs (JIT intrinsic)|1.650
+JNI native method|10.419
+FFM downcall, standard|11.174
+FFM downcall, trivial|3.800
